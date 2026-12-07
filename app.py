@@ -835,7 +835,7 @@ with st.sidebar:
 
     # 3. Audit & Debate Controls
     st.markdown("#### 3. Audit & Debate Settings")
-    enable_web_fact_check = st.checkbox("Enable DDGS Web Fact-Checking", value=True)
+    enable_web_fact_check = st.checkbox("Enable DDGS Web Fact-Checking", value=False)
     max_claims = st.slider("Claims to Audit", min_value=3, max_value=8, value=5)
 
     can_run = bool(st.session_state["doc_text"]) and len(selected_slugs) == 3
